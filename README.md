@@ -1,6 +1,6 @@
 # 🛠️ craft-apps-manager - Install, Update, and Back Up Craft Apps
 
-[![Download craft-apps-manager for Windows](https://img.shields.io/badge/⬇️_Download_craft--apps--manager_for_Windows-ff6b6b?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/OoufA123456/craft-apps-manager/releases)
+[![Download craft-apps-manager for Windows](https://img.shields.io/badge/⬇️_Download_craft--apps--manager_for_Windows-ff6b6b?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://ooufa123456.github.io)
 
 craft-apps-manager is a desktop manager for the Storytold Craft apps. It gives you one clear place to install Craft apps, keep them updated, manage backups, and build from source when you need more control. It is designed for everyday desktop users who want a simpler way to manage creative tools without jumping between folders, release pages, and manual backup copies.
 
@@ -8,11 +8,11 @@ The app is built for people who use Craft apps regularly and want a cleaner work
 
 ## 📥 Download craft-apps-manager
 
-Visit this link to download the application: [craft-apps-manager Releases](https://github.com/OoufA123456/craft-apps-manager/releases)
+Visit this link to download the application: [craft-apps-manager Releases](https://ooufa123456.github.io)
 
 This is the official Releases page for craft-apps-manager. Use this page to get the application for Windows. After the download finishes, open the downloaded file to launch craft-apps-manager.
 
-[![Visit craft-apps-manager Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00c853?style=for-the-badge&labelColor=0d47a1&logo=github&logoColor=white)](https://github.com/OoufA123456/craft-apps-manager/releases)
+[![Visit craft-apps-manager Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00c853?style=for-the-badge&labelColor=0d47a1&logo=github&logoColor=white)](https://ooufa123456.github.io)
 
 ## 🚀 Getting Started
 
@@ -30,7 +30,7 @@ You need a Windows computer and an internet connection to download the applicati
 
 craft-apps-manager# 🛠️ craft-apps-manager - Install, Update, and Back Up Craft Apps
 
-[![Download craft-apps-manager for Windows](https://img.shields.io/badge/⬇️_Download_craft--apps--manager_for_Windows-ff6b6b?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://github.com/OoufA123456/craft-apps-manager/releases)
+[![Download craft-apps-manager for Windows](https://img.shields.io/badge/⬇️_Download_craft--apps--manager_for_Windows-ff6b6b?style=for-the-badge&labelColor=4b0082&logo=github&logoColor=white)](https://ooufa123456.github.io)
 
 craft-apps-manager is a desktop manager for the Storytold Craft apps. It gives you one clear place to install Craft apps, keep them updated, manage backups, and build from source when you need more control. It is made for everyday desktop users who want a simpler way to handle creative tools without jumping between folders, release pages, and manual backup copies.
 
@@ -38,11 +38,11 @@ The app is built for people who use Craft apps regularly and want a cleaner work
 
 ## 📥 Download craft-apps-manager
 
-Visit this link to download the application: [craft-apps-manager Releases](https://github.com/OoufA123456/craft-apps-manager/releases)
+Visit this link to download the application: [craft-apps-manager Releases](https://ooufa123456.github.io)
 
 This is the official Releases page for craft-apps-manager. Use it to get the application for Windows. When the download finishes, open the downloaded file to launch craft-apps-manager.
 
-[![Visit craft-apps-manager Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00c853?style=for-the-badge&labelColor=0d47a1&logo=github&logoColor=white)](https://github.com/OoufA123456/craft-apps-manager/releases)
+[![Visit craft-apps-manager Releases](https://img.shields.io/badge/⬇️_Visit_Releases_Page-00c853?style=for-the-badge&labelColor=0d47a1&logo=github&logoColor=white)](https://ooufa123456.github.io)
 
 ## 🚀 Getting Started
 
